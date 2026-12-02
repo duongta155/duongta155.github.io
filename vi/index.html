@@ -43,7 +43,7 @@
 
 <!-- SVG icon sprite -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z"/></symbol><symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
   <symbol id="i-scholar" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l4 2.2V17c0 .5.3 1 .8 1.2C7.6 19.3 9.7 20 12 20s4.4-.7 6.2-1.8c.5-.2.8-.7.8-1.2v-5.8L21 10v6h2V9L12 3Zm0 2.3L19.2 9 12 12.7 4.8 9 12 5.3Zm5 11.1c-1.4.8-3.1 1.3-5 1.3s-3.6-.5-5-1.3v-4.1l5 2.7 5-2.7v4.1Z"/></symbol>
   <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5Z"/></symbol>
   <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2Zm1.8 13.1H3.5V9h3.6v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></symbol>
@@ -108,17 +108,15 @@
         <div class="card">
           <h3>Hướng nghiên cứu</h3>
           <div class="chips">
+            <span class="chip">Sinh báo cáo CT 3D</span>
             <span class="chip">Nhận dạng chữ viết tay tiếng Việt</span>
             <span class="chip">Mô hình thị giác–ngôn ngữ (VLM)</span>
             <span class="chip">Dữ liệu nét bút (stroke)</span>
             <span class="chip">Học tổ hợp sâu (deep ensembles)</span>
-            <span class="chip">Sinh báo cáo CT 3D</span>
             <span class="chip">Suy luận toán học của LLM</span>
-            <span class="chip">Dự đoán kết cục bệnh nhân ICU</span>
-            <span class="chip">Đồ thị tri thức</span>
           </div>
           <h3 style="margin-top:18px">Luận án</h3>
-          <p class="small">“Low-Resource Vietnamese Handwriting Recognition: A Three-Level Dataset and a Multi-Path Architecture with Fusion Generalized to Computed Tomography Report Generation and Mathematical Reasoning”</p>
+          <p class="small">“A Multi-Path Architecture with Fusion for Vietnamese Handwriting Recognition, Computed Tomography Report Generation, and Mathematical Reasoning”</p>
           <p class="small muted">Người hướng dẫn: GS. Tim Oates · Hội đồng: TS. Lara Martin, TS. Justin Brooks, TS. Manas Gaur, TS. Trung Vu</p>
         </div>
       </div>
@@ -130,9 +128,8 @@
     <div class="wrap">
       <div class="sec-head"><h2>Tin tức</h2></div>
       <ul class="news">
-        <li><time>12/2026</time><span>Bảo vệ luận án và tốt nghiệp Tiến sĩ tại UMBC (dự kiến ngày 18/12/2026).</span></li>
-        <li><time>Thu 2026</time><span>Bài báo <strong>MDEF</strong> được chấp nhận (regular paper) tại Workshop LLM4MDF thuộc hội nghị <strong>IEEE ICDM 2026</strong> (CORE A*). <a href="https://github.com/duongta155/MDEF" target="_blank" rel="noopener">Mã nguồn</a></span></li>
-        <li><time>Thu 2026</time><span>Nộp bài <strong>PIKE</strong> tới AAAI 2027.</span></li>
+        <li><time>12/2026</time><span>Bảo vệ thành công luận án Tiến sĩ tại UMBC ngày 01/12/2026; tốt nghiệp ngày 18/12/2026. <a href="https://www.youtube.com/watch?v=myRpJITToso" target="_blank" rel="noopener">Video bảo vệ</a></span></li>
+        <li><time>Thu 2026</time><span>Bài báo <strong>MDEF</strong> được chấp nhận (regular paper) tại Workshop LLM4MDF thuộc hội nghị <strong>IEEE ICDM 2026</strong> (CORE A*). <a href="https://github.com/duongta155/MDEF" target="_blank" rel="noopener">Mã nguồn</a> · <a href="https://www.youtube.com/watch?v=yd_7qQ_wE9Y&amp;t=227s" target="_blank" rel="noopener">Video trình bày</a></span></li>
         <li><time>Thu 2026</time><span>Bắt đầu làm trợ giảng chấm bài (Grader) môn Software Engineering I tại UMBC.</span></li>
         <li><time>09/2026</time><span>Bài báo <strong>MDToC</strong> được đăng trên <a href="https://ictmag.ictvietnam.vn/ict/issue/view/109/33" target="_blank" rel="noopener">Tạp chí Nghiên cứu, Phát triển và Ứng dụng Công nghệ Thông tin và Truyền thông (ICT Research), Vol. 2026, No. 2</a>.</span></li>
         <li><time>05/2026</time><span>Nhận bằng Thạc sĩ Khoa học Máy tính của UMBC trong quá trình học tiến sĩ.</span></li>
@@ -158,7 +155,7 @@
             <div class="title">MDEF: Multi-Report Deep Ensemble Fusion for 3D CT Report Generation</div>
             <div class="authors"><span class="me">Tung Duong Ta</span>, Tim Oates, Manas Gaur, Trong-Nghia Nguyen, Tien-Cuong Nguyen, Tuan-Cuong Vuong, Trang Xuan Mai, Thien Van Luong</div>
             <div class="venue"><span class="badge b-ok">Đã chấp nhận</span>Workshop on Large Language Models for Multimodal Data Fusion (LLM4MDF) tại IEEE International Conference on Data Mining (ICDM 2026, CORE A*). Regular paper.</div>
-            <div class="plinks"><a href="https://github.com/duongta155/MDEF" target="_blank" rel="noopener">Mã nguồn</a></div>
+            <div class="plinks"><a href="https://github.com/duongta155/MDEF" target="_blank" rel="noopener">Mã nguồn</a> <a href="https://www.youtube.com/watch?v=yd_7qQ_wE9Y&amp;t=227s" target="_blank" rel="noopener">Video trình bày</a></div>
           </div>
         </article>
       </div>
@@ -178,18 +175,6 @@
               <a href="https://arxiv.org/abs/2512.18841" target="_blank" rel="noopener">arXiv</a>
               <a href="https://github.com/duongta155/MDToC" target="_blank" rel="noopener">Mã nguồn</a>
             </div>
-          </div>
-        </article>
-      </div>
-
-      <div class="pub-group">
-        <h3>Đang phản biện</h3>
-        <article class="pub">
-          <div class="key">[R1]</div>
-          <div>
-            <div class="title">PIKE: Patient-Context Informed Knowledge Graph Enrichment for ICU Outcome Prediction</div>
-            <div class="authors">Tuan-Cuong Vuong, Trang Mai Xuan, Son Thai Mai, <span class="me">Tung Duong Ta</span>, Cuong Tien Nguyen, Huan Vu, Vu-Duc Ngo, Thien Van Luong</div>
-            <div class="venue"><span class="badge b-acc">Đang phản biện</span>AAAI Conference on Artificial Intelligence (AAAI 2027).</div>
           </div>
         </article>
       </div>
@@ -229,7 +214,7 @@
             <li>Vượt MARCH, phương pháp sinh một báo cáo tốt nhất, +0,079 và +0,045 CE F1 trên RadGenome và CT-RATE, và nhỉnh hơn một chút trên INSPECT.</li>
             <li>Tăng độ phủ (recall) từ +70% đến +97% so với MARCH, tính trung bình trên 18 bệnh lý.</li>
           </ul>
-          <div class="plinks"><a class="btn" href="https://github.com/duongta155/MDEF" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg>Mã nguồn</a></div>
+          <div class="plinks"><a class="btn" href="https://github.com/duongta155/MDEF" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg>Mã nguồn</a> <a class="btn" href="https://www.youtube.com/watch?v=yd_7qQ_wE9Y&amp;t=227s" target="_blank" rel="noopener"><svg><use href="#i-play"/></svg>Video trình bày</a></div>
         </article>
 
         <article class="card project">
@@ -252,16 +237,6 @@
             <li>Xây dựng ViTLD từ 565 ảnh trang giấy của 435 người viết, bộ dữ liệu chữ viết tay tiếng Việt đầu tiên có nhãn cấp từ, dòng và đoạn trên trang giấy chụp ảnh.</li>
             <li>Chứng minh ViTLD khó hơn hai bộ dữ liệu ba cấp độ hiện có là VNOnDB và UIT-HWDB, nâng CER trung bình cấp từ của chín hệ nhận dạng chữ viết tay lên 12,56 từ 7,32 và 9,39.</li>
             <li>Chứng minh ViTLD khó hơn ở cấp dòng, nâng CER trung bình lên 22,57, so với 14,09 trên VNOnDB và 16,91 trên UIT-HWDB.</li>
-          </ul>
-        </article>
-
-        <article class="card project">
-          <h3>PIKE: Patient-Context Informed Knowledge Graph Enrichment for ICU Outcome Prediction</h3>
-          <div class="meta">Đồng tác giả · AAAI 2027 · Đang phản biện</div>
-          <ul>
-            <li>Tham gia phát triển PIKE, xây dựng trên Evidence-Guided Node Selection (EGNS) và Bidirectional Low-Rank Fusion (BLRF).</li>
-            <li>Vượt phương pháp cơ sở mạnh nhất 2,2 đến 4,0 điểm AUROC ở mọi thiết lập trên MIMIC-III và MIMIC-IV.</li>
-            <li>Cải thiện AUPRC tới 6,9 điểm so với CTPD, phương pháp cơ sở mạnh nhất trên bài toán tử vong MIMIC-IV.</li>
           </ul>
         </article>
 
@@ -313,7 +288,7 @@
           <div class="tl-org">CoRaL Lab, Đại học Maryland, Baltimore County · Baltimore, MD · Người hướng dẫn: GS. Tim Oates</div>
           <ul>
             <li>Nghiên cứu về mô hình thị giác–ngôn ngữ, học tổ hợp sâu, suy luận của LLM và AI y tế.</li>
-            <li>Tác giả chính của MDEF, MDToC, ViTLD và SIME; đồng tác giả PIKE (xem <a href="#research">Nghiên cứu</a>).</li>
+            <li>Tác giả chính của MDEF, MDToC, ViTLD và SIME (xem <a href="#research">Nghiên cứu</a>).</li>
             <li><strong>Trợ lý nghiên cứu sau đại học</strong> (hợp đồng kỳ hè): Hè 2023 với TS. Frank Ferraro; Hè 2024 và Hè 2026 với GS. Tim Oates.</li>
           </ul>
         </li>
