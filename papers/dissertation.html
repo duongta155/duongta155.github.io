@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Multi-Path Architecture with Fusion for Vietnamese Handwriting Recognition, Computed Tomography Report Generation, and Mathematical Reasoning</title>
+
+  <!-- Google Scholar metadata -->
+  <meta name="citation_title" content="A Multi-Path Architecture with Fusion for Vietnamese Handwriting Recognition, Computed Tomography Report Generation, and Mathematical Reasoning">
+  <meta name="citation_author" content="Ta, Tung Duong">
+  <meta name="citation_author_institution" content="University of Maryland, Baltimore County">
+  <meta name="citation_publication_date" content="2026/12">
+  <meta name="citation_dissertation_institution" content="University of Maryland, Baltimore County">
+  <meta name="citation_dissertation_name" content="Ph.D. dissertation">
+  <meta name="citation_technical_report_number" content="ProQuest 32909116">
+  <meta name="citation_language" content="en">
+  <meta name="citation_keywords" content="multi-path architecture; fusion; Vietnamese handwriting recognition; CT report generation; mathematical reasoning">
+  <meta name="citation_pdf_url" content="https://duongta155.github.io/papers/dissertation.pdf">
+  <meta name="citation_abstract_html_url" content="https://duongta155.github.io/papers/dissertation.html">
+
+  <style>
+    body { font-family: Georgia, "Times New Roman", serif; max-width: 760px; margin: 40px auto; padding: 0 16px; color: #222; line-height: 1.6; background: #fff; }
+    h1 { font-size: 1.6em; line-height: 1.3; }
+    .meta { color: #555; }
+    .links a { margin-right: 16px; }
+  </style>
+</head>
+<body>
+  <h1>A Multi-Path Architecture with Fusion for Vietnamese Handwriting Recognition, Computed Tomography Report Generation, and Mathematical Reasoning</h1>
+  <p>Tung Duong Ta</p>
+  <p class="meta">Ph.D. dissertation, Department of Computer Science and Electrical Engineering, University of Maryland, Baltimore County, December 2026. Advisor: Dr. Tim Oates. ProQuest publication number 32909116.</p>
+  <p class="links">
+    <a href="dissertation.pdf">PDF (169 pages)</a>
+    <a href="https://www.youtube.com/watch?v=myRpJITToso">Defense video</a>
+  </p>
+  <h2>Abstract</h2>
+  <p>Vietnamese is a low-resource language, and Vietnamese handwriting recognition presents two distinct problems. The first problem is a Vietnamese diacritical challenge at recognition time. Vietnamese marks tone and vowel with diacritics that are visually minor and semantically decisive, and most fine-tuned vision-language models treat those diacritics as incidental pixel detail while only one labeled training source is available. The second problem is the limited availability of three-level handwriting datasets. Only two public Vietnamese datasets are annotated at the word, line, and paragraph levels, and since both derive from the same source of texts, a result obtained on one cannot be verified on the other.</p>
+  <p>To address the first problem, this dissertation proposes, as its main contribution, a multi-path architecture with fusion for word-level Vietnamese handwriting recognition. The architecture processes the same input through two parallel paths, one using a stroke representation and the other an image representation. A fusion technique then combines their outputs using character-level ROVER with a cross-modal agreement boost. On two word-level Vietnamese benchmarks, VN-Para and VN-Addr, the proposed architecture reduces the character error rate (CER) by 0.89 and 0.72, respectively, against the strongest ensemble of the same size that uses only the image representation, lowering the out-of-distribution CER by about 11% and 9% in relative terms.</p>
+  <p>This dissertation further demonstrates the effectiveness of the same multi-path architecture with fusion in two additional domains. In three-dimensional (3D) computed tomography (CT) report generation, the paths are formed by several report generators under stochastic decoding. A clinical extractor maps each path&rsquo;s report to an 18-pathology binary vector, and a logical-OR aggregator serves as the fusion technique. On three 3D CT report generation benchmarks, this design raises clinical-efficacy recall by 70% to 97% in relative terms and improves clinical-efficacy F1 over MARCH, the strongest single-path report generation system evaluated on all three, by 24.4% on RadGenome, 15.2% on CT-RATE, and 4.3% on INSPECT in relative terms. In mathematical reasoning with large language models (LLMs), each path is a solution developed over a tree of concepts, and a calculation verification loop evaluates and corrects the calculations of each path. Majority voting then serves as the fusion technique. With GPT-4-Turbo, this design improves over Graph-of-Thoughts, the strongest multi-path prompting technique evaluated, by 5.0 percentage points on CHAMP, 5.4 on MATH, and 4.0 on Game-of-24.</p>
+  <p>To address the second problem and to support the evaluation of this architecture, this dissertation also presents ViTLD, a Vietnamese handwriting dataset of 565 photographed paper images, 9,712 line images and 104,697 word images from 435 writers, annotated at the paragraph, line, and word levels. Across nine handwriting recognition systems, most systems achieve their highest CER and word error rate (WER) on ViTLD, differing from both existing three-level Vietnamese datasets by 3.17 character error rate on average at word level and 5.66 at line level. These results show that the existing datasets understate recognition error on photographed handwriting, so the multi-path architecture with fusion is evaluated on VN-Para, an out-of-distribution benchmark drawn from ViTLD.</p>
+  <p>In summary, the thesis of this dissertation is that when a single path loses information that the task depends on, a multi-path architecture with fusion can recover that information, provided that its paths carry complementary information.</p>
+  <h2>Cite</h2>
+  <pre style="white-space:pre-wrap;font-size:.9em;background:#f5f5f5;padding:12px">@phdthesis{ta2026multipath,
+  author = {Ta, Tung Duong},
+  title  = {A Multi-Path Architecture with Fusion for Vietnamese Handwriting Recognition, Computed Tomography Report Generation, and Mathematical Reasoning},
+  school = {University of Maryland, Baltimore County},
+  year   = {2026},
+  note   = {ProQuest publication number 32909116}
+}</pre>
+  <p><a href="../index.html">&larr; Tung Duong Ta</a></p>
+</body>
+</html>
