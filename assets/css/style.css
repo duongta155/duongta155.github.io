@@ -250,3 +250,22 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 
 /* A lone last project card spans the full row instead of leaving a gap */
 .projects > .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+/* Main research focus (3D CT) highlight */
+.focus-badge {
+  display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+  color: #fff; background: var(--accent); padding: 3px 10px; border-radius: 999px; margin-bottom: 10px;
+}
+:root[data-theme="dark"] .focus-badge { color: #0d1620; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .focus-badge { color: #0d1620; } }
+.focus-card, .project.featured {
+  border: 2px solid var(--accent);
+  background: linear-gradient(180deg, var(--accent-soft), var(--surface) 70%);
+}
+.chip-focus { background: var(--accent); color: #fff; font-weight: 600; }
+:root[data-theme="dark"] .chip-focus { color: #0d1620; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .chip-focus { color: #0d1620; } }
+.focus-text { color: var(--accent); font-weight: 600; }
+.projects > .project.featured { grid-column: 1 / -1; }
+/* with a full-width featured card first, the remaining cards pair up evenly */
+.projects:has(> .project.featured:first-child) > .card:last-child:nth-child(odd):not(.featured) { grid-column: auto; }
