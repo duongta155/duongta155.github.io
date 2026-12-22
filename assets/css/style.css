@@ -269,3 +269,6 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 .projects > .project.featured { grid-column: 1 / -1; }
 /* with a full-width featured card first, the remaining cards pair up evenly */
 .projects:has(> .project.featured:first-child) > .card:last-child:nth-child(odd):not(.featured) { grid-column: auto; }
+
+/* lone card after a featured card spans full width */
+.projects > .project.featured:first-child + .card:last-child { grid-column: 1 / -1; }
